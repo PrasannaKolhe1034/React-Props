@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title></title>
+    </head>
+    <body>
+        <script>
+            import React from 'react';
+            import ReactDOM from 'react-dom';
+            class Customer extends React.components{
+                render(){ 
+                    return <h2> I am from (this.props.city)</h2>
+                }
+            }
+          class Details extends React.component {
+                render() {
+                    return(
+                        <h1>Hello</h1>
+                        <Customer city="Chennai"/> 
+                    );
+                }
+            }
+            ReactDOM.render(<Details />,document.getElementById('root'))
+        </script>
+    </body>
+</html>
